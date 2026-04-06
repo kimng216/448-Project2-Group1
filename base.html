@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSULB Horn Center Computer Lab</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div class="header-eyebrow">CSULB · Horn Center · Computer Lab</div>
+      <div class="header-title">Study Group Stations</div>
+      <div class="header-sub">12 Stations · Help Desk · 2 Side Wings</div>
+    </div>
+
+    <div class="room">
+      <!-- Entrance -->
+      <div class="entrance">
+        <div class="entrance-gap"></div>
+        <div class="entrance-label">entrance</div>
+      </div>
+
+      <!-- Sides -->
+      <div class="side left">
+        <span class="side-label">single computers</span>
+      </div>
+      <div class="side right">
+        <span class="side-label">single computers</span>
+      </div>
+
+      <!-- Top group: stations 1–6 -->
+      <div class="station-group top">
+        <div class="srow">
+          <div class="station" onclick="openModal(4)">
+            <div class="tooltip">Station 4</div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+            <div class="monitor" data-station="4">
+              <span class="monitor-label">Station 4</span>
+            </div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+          </div>
+          <div class="station" onclick="openModal(1)">
+            <div class="tooltip">Station 1</div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+            <div class="monitor" data-station="1">
+              <span class="monitor-label">Station 1</span>
+            </div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+          </div>
+        </div>
+        <div class="srow">
+          <div class="station" onclick="openModal(5)">
+            <div class="tooltip">Station 5</div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+            <div class="monitor" data-station="5">
+              <span class="monitor-label">Station 5</span>
+            </div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+          </div>
+          <div class="station" onclick="openModal(2)">
+            <div class="tooltip">Station 2</div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+            <div class="monitor" data-station="2">
+              <span class="monitor-label">Station 2</span>
+            </div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+          </div>
+        </div>
+        <div class="srow">
+          <div class="station" onclick="openModal(6)">
+            <div class="tooltip">Station 6</div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+            <div class="monitor" data-station="6">
+              <span class="monitor-label">Station 6</span>
+            </div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+          </div>
+          <div class="station" onclick="openModal(3)">
+            <div class="tooltip">Station 3</div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+            <div class="monitor" data-station="3">
+              <span class="monitor-label">Station 3</span>
+            </div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Help Desk -->
+      <div class="help-desk">
+        <div class="help-desk-title">Help Desk</div>
+        <div class="help-desk-sub">check-in</div>
+      </div>
+
+      <!-- Bottom group: stations 7–12 -->
+      <div class="station-group bottom">
+        <div class="srow">
+          <div class="station" onclick="openModal(10)">
+            <div class="tooltip">Station 10</div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+            <div class="monitor" data-station="10">
+              <span class="monitor-label">Station 10</span>
+            </div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+          </div>
+          <div class="station" onclick="openModal(7)">
+            <div class="tooltip">Station 7</div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+            <div class="monitor" data-station="7">
+              <span class="monitor-label">Station 7</span>
+            </div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+          </div>
+        </div>
+        <div class="srow">
+          <div class="station" onclick="openModal(11)">
+            <div class="tooltip">Station 11</div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+            <div class="monitor" data-station="11">
+              <span class="monitor-label">Station 11</span>
+            </div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+          </div>
+          <div class="station" onclick="openModal(8)">
+            <div class="tooltip">Station 8</div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+            <div class="monitor" data-station="8">
+              <span class="monitor-label">Station 8</span>
+            </div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+          </div>
+        </div>
+        <div class="srow">
+          <div class="station" onclick="openModal(12)">
+            <div class="tooltip">Station 12</div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+            <div class="monitor" data-station="12">
+              <span class="monitor-label">Station 12</span>
+            </div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+          </div>
+          <div class="station" onclick="openModal(9)">
+            <div class="tooltip">Station 9</div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+            <div class="monitor" data-station="9">
+              <span class="monitor-label">Station 9</span>
+            </div>
+            <div class="dots-row">
+              <div class="dot"></div>
+              <div class="dot"></div>
+              <div class="dot"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="legend">
+      <div class="legend-item">
+        <div class="leg-monitor"></div>
+        Station
+      </div>
+      <div class="legend-item">
+        <div class="leg-pip available"></div>
+        Available
+      </div>
+      <div class="legend-item">
+        <div class="leg-pip occupied"></div>
+        Occupied
+      </div>
+    </div>
+
+    <!-- ── Modal Overlay ── -->
+    <div
+      class="modal-overlay"
+      id="modalOverlay"
+      onclick="handleOverlayClick(event)"
+    >
+      <div class="modal">
+        <!-- Modal Header -->
+        <div class="modal-header">
+          <div>
+            <div class="modal-title" id="modalTitle">Station 1</div>
+            <div class="modal-sub">Book a time slot for this station</div>
+          </div>
+          <button class="modal-close" onclick="closeModal()">✕</button>
+        </div>
+
+        <!-- Modal Body -->
+        <div class="modal-body">
+          <!-- Left: Calendar -->
+          <div class="modal-left">
+            <!-- Week nav -->
+            <div class="cal-nav">
+              <button class="cal-nav-btn" onclick="shiftWeek(-1)">
+                &#8249;
+              </button>
+              <span class="cal-nav-label" id="calNavLabel"></span>
+              <button class="cal-nav-btn" onclick="shiftWeek(1)">
+                &#8250;
+              </button>
+            </div>
+
+            <!-- ★ Sticky day-header row (outside scroll area) -->
+            <div class="cal-header-row" id="calHeaderRow">
+              <div class="cal-header-gutter"></div>
+              <div class="cal-header-days" id="calHeaderDays"></div>
+            </div>
+
+            <!-- Scrollable time grid (no headers inside) -->
+            <div class="cal-wrap" id="calWrap">
+              <div class="cal-gutter" id="calGutter"></div>
+              <div class="cal-grid" id="calGrid"></div>
+            </div>
+          </div>
+
+          <!-- Right: Booking form -->
+          <div class="modal-right">
+            <!-- ★ Day picker buttons -->
+            <div class="booking-section">
+              <div class="booking-section-title">Select Day</div>
+              <div class="day-picker" id="dayPicker"></div>
+            </div>
+
+            <div class="booking-section">
+              <div class="booking-section-title">Selected Day</div>
+              <div class="booking-day-display" id="bookingDay">—</div>
+            </div>
+
+            <div class="booking-section">
+              <div class="booking-section-title">Start Time</div>
+              <div class="time-inputs">
+                <input
+                  class="time-input"
+                  id="startHour"
+                  type="number"
+                  min="1"
+                  max="12"
+                  placeholder="HH"
+                />
+                <span class="time-colon">:</span>
+                <input
+                  class="time-input"
+                  id="startMin"
+                  type="number"
+                  min="0"
+                  max="59"
+                  placeholder="MM"
+                />
+                <select class="period-select" id="startPeriod">
+                  <option>AM</option>
+                  <option selected>PM</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="booking-section">
+              <div class="booking-section-title">End Time</div>
+              <div class="time-inputs">
+                <input
+                  class="time-input"
+                  id="endHour"
+                  type="number"
+                  min="1"
+                  max="12"
+                  placeholder="HH"
+                />
+                <span class="time-colon">:</span>
+                <input
+                  class="time-input"
+                  id="endMin"
+                  type="number"
+                  min="0"
+                  max="59"
+                  placeholder="MM"
+                />
+                <select class="period-select" id="endPeriod">
+                  <option>AM</option>
+                  <option selected>PM</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="booking-summary" id="bookingSummary">
+              Select a day, then drag a time slot on the calendar — or pick a
+              day and enter times manually.
+            </div>
+
+            <div class="booking-section">
+              <div class="booking-section-title">Number of People</div>
+              <select
+                class="people-select"
+                id="peopleCount"
+                onchange="renderAttendeeRows()"
+              >
+                <option value="0">Select...</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+              </select>
+            </div>
+
+            <div id="attendeeRows"></div>
+
+            <div class="booking-actions">
+              <button
+                class="btn-book"
+                id="bookBtn"
+                onclick="confirmBooking()"
+                disabled
+              >
+                Confirm Booking
+              </button>
+              <button class="btn-clear" onclick="clearSelection()">
+                Clear
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="modal.js"></script>
+
+    <!-- Checkout alert dialog -->
+    <div class="alert-overlay" id="checkoutAlert">
+      <div class="alert-box">
+        <div class="alert-icon">✓</div>
+        <div class="alert-title">Booking Confirmed</div>
+        <div class="alert-message">
+          Your group will automatically be checked out after your reservation.
+          No further action is required.
+        </div>
+        <button
+          class="alert-btn"
+          onclick="
+            document.getElementById('checkoutAlert').classList.remove('active')
+          "
+        >
+          Got it
+        </button>
+      </div>
+    </div>
+
+    <!-- Edit / Delete  -->
+<div class="alert-overlay" id="reservationEditor">
+  <div class="alert-box reservation-editor-box">
+    <div class="alert-title">Edit Reservation</div>
+
+    <div class="booking-section">
+      <div class="booking-section-title">Time</div>
+      <div class="booking-day-display" id="editReservationTime">—</div>
+    </div>
+
+    <div class="booking-section">
+      <div class="booking-section-title">Expected Number of People</div>
+      <select class="people-select" id="editPeopleCount">
+        <option value="0">Select...</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+      </select>
+    </div>
+    
+    <div id="editAttendeeRows"></div>
+
+    <div class="booking-section">
+      <div class="booking-section-title">Notes</div>
+      <input
+        class="attendee-input"
+        id="editReservationNotes"
+        type="text"
+        placeholder="Optional notes"
+      />
+    </div>
+
+    <div class="booking-actions">
+      <button class="btn-book" onclick="saveReservationEdit()">
+        Save Changes
+      </button>
+      <button class="btn-clear" onclick="deleteReservation()">
+        Delete Reservation
+      </button>
+      <button class="btn-clear" onclick="closeReservationEditor()">
+        Cancel
+      </button>
+    </div>
+  </div>
+</div>
+  </body>
+</html>
