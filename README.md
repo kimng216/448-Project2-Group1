@@ -4,13 +4,11 @@
 
 This project is a **UI prototype for reserving group study stations** in the CSULB Horn Center Computer Lab.
 It demonstrates user-centered design principles by providing a **visual lab layout and an interactive calendar** for reserving stations. The prototype focuses on improving usability by making it easier for students to quickly view station availability and book time slots.
-
 This is a **front-end prototype only** and does not require a backend server.
-
----
 
 ## How to Run the Prototype
 1. Download or clone the project folder.
+
 2. Ensure the following files are in the same directory:
 base.html
 modal.js
@@ -19,7 +17,6 @@ style.css
 3. Open the prototype in a web browser:
 * Double-click **`base.html`**, or
 * Right-click **`base.html` → Open With → Browser**
-
 The interface will load and you can interact with the lab layout and reservation system.
 
 ## Basic Usage
